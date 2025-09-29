@@ -1,4 +1,4 @@
-# SwiftCenter
+# SwiftCentre
 
 ## Overview
 
@@ -10,16 +10,16 @@ A simple Swift UI package to center views horizontally and vertically.
 - Paste git url `https://github.com/dotsehyde/SwiftCentre.git` in search bar
 
 ```swift
-import SwiftCenter
+import SwiftCentre
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
      
             Text("Hello, World!")
-               .frame(width: 200, height: 200)
                .centerHorizontally()
                .centerVertically()
+               .frame(width: 200, height: 200)
     }
 }
 ```
