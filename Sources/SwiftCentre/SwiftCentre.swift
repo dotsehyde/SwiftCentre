@@ -12,7 +12,7 @@ extension View {
             Spacer()
         }
     }
-    public func centerVeritically() -> some View {
+    public func centerVertically() -> some View {
         VStack {
             Spacer()
             self
